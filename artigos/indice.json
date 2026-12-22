@@ -1,0 +1,52 @@
+[
+  {
+    "id": "lei-14133-guia-pratico",
+    "title": "Lei 14.133/2023: Guia Prático para Licitações Públicas",
+    "date": "2024-01-15",
+    "author": "Adriano",
+    "tags": ["licitações", "lei 14133", "legislação"],
+    "resumo": "Principais mudanças e pontos de atenção da nova Lei de Licitações para gestores públicos e fornecedores.",
+    "arquivo": "lei-14133-guia-pratico.md",
+    "categoria": "Legislação"
+  },
+  {
+    "id": "pregao-eletronico-passo-a-passo",
+    "title": "Pregão Eletrônico: Passo a Passo para Participar",
+    "date": "2024-02-10",
+    "author": "Adriano",
+    "tags": ["pregao", "eletronico", "licitacao"],
+    "resumo": "Como se cadastrar, enviar lances e vencer um pregão eletrônico no portal de compras públicas.",
+    "arquivo": "pregao-eletronico-passo-a-passo.md",
+    "categoria": "Tutoriais"
+  },
+  {
+    "id": "dispensa-de-licitacao-limites",
+    "title": "Dispensa de Licitação: Limites e Requisitos",
+    "date": "2024-03-05",
+    "author": "Adriano",
+    "tags": ["dispensa", "licitacao", "lei 14133"],
+    "resumo": "Quando é possível dispensar a licitação, valores limites e documentação necessária para a contratação direta.",
+    "arquivo": "dispensa-de-licitacao-limites.md",
+    "categoria": "Legislação"
+  },
+  {
+    "id": "registro-de-precos-vantagens",
+    "title": "Registro de Preços: Vantagens e Cuidados",
+    "date": "2024-03-20",
+    "author": "Adriano",
+    "tags": ["registro de precos", "licitacao", "contratacao"],
+    "resumo": "Entenda como funciona o registro de preços, sua validade e os cuidados para evitar irregularidades.",
+    "arquivo": "registro-de-precos-vantagens.md",
+    "categoria": "Tutoriais"
+  },
+  {
+    "id": "licitacao-sustentavel-criterios",
+    "title": "Licitação Sustentável: Critérios Ambientais em Editais",
+    "date": "2024-04-02",
+    "author": "Adriano",
+    "tags": ["sustentabilidade", "edital", "licitacao"],
+    "resumo": "Como incluir critérios ambientais e sociais em editais de licitação pública de acordo com a legislação vigente.",
+    "arquivo": "licitacao-sustentavel-criterios.md",
+    "categoria": "Especiais"
+  }
+]
