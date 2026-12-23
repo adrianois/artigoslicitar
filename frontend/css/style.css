@@ -1,73 +1,7 @@
-/* Custom styles for the reading interface, complementing Tailwind CSS */
-body {
-  @apply antialiased text-gray-800 leading-relaxed bg-gray-50 min-h-screen flex items-center justify-center;
-}
+/* Complementa o Tailwind do CDN, que não processa @apply em arquivos externos. */
 
-.container {
-  @apply max-w-4xl mx-auto p-4 sm:p-6 lg:p-8;
-}
-
-/* Article card styling */
-.article-card {
-  @apply rounded-lg shadow-md border border-gray-200 bg-white hover:border-gray-300 transition-shadow duration-200;
-}
-
-/* Header and title */
-.article-header {
-  @apply text-2xl font-bold mb-4 text-gray-900;
-}
-
-.article-meta {
-  @apply text-sm text-gray-600 flex items-center space-x-2;
-}
-
-/* Summary text */
-.article-summary {
-  @apply mt-2 text-base leading-relaxed text-gray-700;
-}
-
-/* Search input */
-.search-input {
-  @apply w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500;
-}
-
-/* Responsive grid for article list */
-.article-grid {
-  @apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3;
-}
-
-/* Reader view container */
-.reader-container {
-  @apply mx-auto my-8 p-4 rounded-lg shadow-lg bg-white max-w-3xl;
-}
-
-/* Markdown content styling */
-.reader-content {
-  @apply prose prose-lg max-w-none;
-}
-
-/* Code blocks */
-.reader-content pre {
-  @apply bg-gray-900 text-white rounded-md p-2 overflow-x-auto;
-}
-
-/* Inline code */
-.reader-content code {
-  @apply bg-gray-200 text-gray-800 rounded px-1 py-0.5;
-}
-
-/* Responsive adjustments */
-@media (max-width: 640px) {
-  .article-header {
-    @apply text-xl;
-  }
-  .article-summary {
-    @apply text-sm;
-  }
-}
-
-@media (min-width: 1024px) {
-  .reader-container {
-    @apply p-6;
-  }
+/* Tabelas largas rolam dentro do artigo no celular. */
+.prose table {
+  display: block;
+  overflow-x: auto;
 }
