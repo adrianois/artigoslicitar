@@ -1,71 +1,46 @@
-document.addEventListener('DOMContentLoaded', async () => {
-    const urlParams = new URLSearchParams(window.location.search);
-    const slug = urlParams.get('artigo');
-    const container = document.getElementById('article-container');
+const titulo = document.getElementById("tituloArtigo");
+const conteudo = document.getElementById("conteudoArtigo");
 
-    if (!slug) {
-        container.innerHTML = `
-            <div class="text-center py-12">
-                <h1 class="text-2xl font-bold text-red-600 mb-2">Artigo não especificado</h1>
-                <p class="text-gray-600 mb-6">Por favor, retorne à página inicial e selecione um artigo válido.</p>
-                <a href="index.html" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Voltar ao Início</a>
-            </div>
-        `;
-        return;
+function falhar(cabecalho, mensagem) {
+  titulo.textContent = cabecalho;
+  conteudo.textContent = mensagem;
+}
+
+async function buscar(url) {
+  const resposta = await fetch(url);
+  if (!resposta.ok) throw new Error(`HTTP ${resposta.status} em ${url}`);
+  return resposta;
+}
+
+async function iniciar() {
+  const id = new URLSearchParams(location.search).get("artigo");
+  try {
+    const indice = await (await buscar("../artigos/indice.json")).json();
+    const artigo = indice.find((a) => a.id === id);
+    if (!artigo) {
+      falhar("Artigo não encontrado", "Volte para a listagem e escolha um artigo.");
+      return;
     }
+    const markdown = (await (await buscar(`../artigos/${artigo.arquivo}`)).text())
+      .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "") // metadados
+      .replace(/^\s*# .*\r?\n/, ""); // o título já aparece no cabeçalho
 
-    try {
-        const response = await fetch(`../artigos/${slug}.md`);
-        
-        if (!response.ok) {
-            throw new Error('Artigo não encontrado');
-        }
+    document.title = `${artigo.title} | Artigos Licitar`;
+    titulo.textContent = artigo.title;
+    document.getElementById("dataArtigo").textContent = artigo.date.split("-").reverse().join("/");
+    document.getElementById("autorArtigo").textContent = artigo.author;
+    document.getElementById("tagsContainer").replaceChildren(...artigo.tags.map((tag) => {
+      const span = document.createElement("span");
+      span.className = "bg-blue-50 text-blue-700 text-xs px-2 py-1 rounded";
+      span.textContent = tag;
+      return span;
+    }));
+    conteudo.innerHTML = marked.parse(markdown);
+    conteudo.querySelectorAll("pre code").forEach((bloco) => hljs.highlightElement(bloco));
+  } catch (erro) {
+    console.error("Erro ao carregar o artigo:", erro);
+    falhar("Erro ao carregar o artigo", "Não foi possível carregar o conteúdo. Tente de novo mais tarde.");
+  }
+}
 
-        const markdownText = await response.text();
-
-        // Configurar marked.js com highlight.js
-        marked.setOptions({
-            highlight: function(code, lang) {
-                if (lang && hljs.getLanguage(lang)) {
-                    return hljs.highlight(code, { language: lang }).value;
-                }
-                return hljs.highlightAuto(code).value;
-            },
-            pedantic: false,
-            gfm: true,
-            breaks: true,
-            sanitize: false,
-            smartLists: true,
-            smartypants: false,
-            xhtml: false
-        });
-
-        // Remover frontmatter YAML simples se existir no início do arquivo
-        let cleanMarkdown = markdownText;
-        if (markdownText.startsWith('---')) {
-            const parts = markdownText.split('---');
-            if (parts.length >= 3) {
-                cleanMarkdown = parts.slice(2).join('---').trim();
-            }
-        }
-
-        const htmlContent = marked.parse(cleanMarkdown);
-        container.innerHTML = `<div class="markdown-body">${htmlContent}</div>`;
-        
-        // Atualizar o título da página se houver tag H1
-        const h1 = container.querySelector('h1');
-        if (h1) {
-            document.title = `${h1.textContent} - Artigos Licitar`;
-        }
-
-    } catch (error) {
-        console.error('Erro ao carregar artigo:', error);
-        container.innerHTML = `
-            <div class="text-center py-12">
-                <h1 class="text-2xl font-bold text-red-600 mb-2">Erro ao carregar o artigo</h1>
-                <p class="text-gray-600 mb-6">Não foi possível carregar o conteúdo solicitado. O artigo pode ter sido removido ou o link está incorreto.</p>
-                <a href="index.html" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Voltar ao Início</a>
-            </div>
-        `;
-    }
-});
+iniciar();
