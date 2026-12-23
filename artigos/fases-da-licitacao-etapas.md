@@ -35,7 +35,7 @@ Sob a Lei 14.133/2021, o planejamento ganhou ainda mais relevância, exigindo ma
 A fase externa é aquela que vem a público. Ela se inicia oficialmente com a **publicação do edital** e é marcada pela interação direta entre a Administração Pública e os potenciais fornecedores/licitantes.
 
 ### Principais atos da Fase Externa:
-1. **Publicação do Edital:** Divulgação oficial do edital no Portal Nacional de Contratações Públicas (PNCP) e em meios de imprensa oficial, garantindo ampla concorrência.
+1. **Publicação do Edital:** O edital deve ser divulgado no PNCP e em imprensa oficial.
 2. **Esclarecimentos e Impugnações:** Período em que os licitantes podem tirar dúvidas sobre o edital ou contestar regras que considerem ilegais ou restritivas. O agente de contratação ou a comissão deve responder formalmente.
 3. **Apresentação de Propostas e lances:** Envio das propostas comerciais e, dependendo da modalidade (como o pregão), a disputa por meio de lances sucessivos.
 4. **Julgamento:** Análise das propostas para verificar se atendem às exigências do edital e classificação da proposta de menor preço ou maior desconto (ou melhor técnica).
