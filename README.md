@@ -25,7 +25,7 @@ A interface web, desenvolvida em HTML/CSS/JavaScript puro (com Tailwind CSS via 
 
 ```
 /artigos
-    indice.json          # Lista de artigos com metadados (title, date, author, tags, summary, path)
+    indice.json          # Lista de artigos com metadados (id, title, date, author, tags, resumo, arquivo, categoria)
     *.md                 # Artigos em Markdown com front‑matter
 /assets
     *.png, *.jpg, ...    # Imagens e diagramas usados nos artigos
@@ -67,12 +67,11 @@ LICENSE
    date: "2024-10-15"
    author: "Seu Nome"
    tags: ["licitações", "lei 14133"]
-   summary: "Breve resumo do conteúdo para listagem."
    ---
    # Conteúdo do artigo...
    ```
 
-4. Atualize `artigos/indice.json` executando o script de geração (opcional – o CI pode fazer isso automaticamente).
+4. Acrescente o artigo em `artigos/indice.json` (`arquivo` é o nome do `.md`).
 
 5. Commit e push:
 
@@ -90,40 +89,23 @@ LICENSE
 
 ## Instalação e Execução Local
 
-Como o frontend é estático, basta servir a pasta `frontend` com um servidor HTTP simples.
-
-### Opção 1 – Python (já vem na maioria das instalações)
+O site lê os arquivos de `artigos/`, então sirva a **raiz do repositório**, não a pasta `frontend`:
 
 ```bash
-cd frontend
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-Acesse `http://localhost:8000` no navegador.
-
-### Opção 2 – Node.js (http-server)
-
-```bash
-npm install -g http-server
-cd frontend
-http-server -p 8000
-```
-
-### Opção 3 – VS Code Live Server
-
-Instale a extensão **Live Server**, abra a pasta `frontend` e clique em *Go Live*.
-
-> **Observação:** o site depende dos arquivos JSON e Markdown presentes nas pastas `artigos/` e `assets/`. Certifique‑se de que o caminho relativo esteja correto ao servir a partir da raiz do repositório ou ajuste as URLs em `app.js`/`reader.js`.
+Acesse `http://localhost:8000/frontend/`.
 
 ---
 
 ## Deploy no GitHub Pages
 
 1. No GitHub, vá em **Settings → Pages**.
-2. Selecione a branch `main` e a pasta `/frontend` como fonte.
-3. Salve. O GitHub Pages publicará automaticamente a URL gerada (ex.: `https://<usuario>.github.io/artigoslicitar/`).
+2. Selecione a branch `main` e a pasta `/ (root)` como fonte.
+3. Salve. O site fica em `https://<usuario>.github.io/artigoslicitar/frontend/`.
 
-A cada push para a branch `main`, o site será atualizado.
+O arquivo `.nojekyll` na raiz é necessário: sem ele, o GitHub converte os `.md` em HTML e o leitor não os encontra.
 
 ---
 
@@ -131,6 +113,4 @@ A cada push para a branch `main`, o site será atualizado.
 
 Este projeto está licenciado sob a licença **MIT** – veja o arquivo `LICENSE` para detalhes.  
 
----
-
-**Contato:** Caso tenha dúvidas ou sugestões, abra uma *issue* ou envie um e‑mail para `ARTIGOS_LICITAR_SUPPORT@${process.env.USERDOMAIN}` (substitua `${process.env.USERDOMAIN}` pela sua variável de ambiente de domínio).
+**Contato:** em caso de dúvidas ou sugestões, abra uma *issue*.
