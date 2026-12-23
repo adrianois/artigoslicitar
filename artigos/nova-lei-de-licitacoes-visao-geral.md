@@ -15,7 +15,7 @@ A nova lei moderniza o regime de licitações, traz maior transparência, organi
 
 ## Objeto e Campo de Aplicação
 
-A lei alcança:
+A lei alcança, conforme o [art. 2º da Lei 14.133/2021](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm):
 
 - Obras, serviços e fornecimentos destinados à administração pública direta e indireta, autárquicas e fundações públicas;
 - Contratos administrativos de execução, por meio de sua celebração e execução;
