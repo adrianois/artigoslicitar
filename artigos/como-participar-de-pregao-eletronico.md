@@ -102,7 +102,7 @@ O pregão eletrônico é a modalidade de licitação mais utilizada pela Adminis
 ## 6. Resultado e recursos
 
 - **Homologação**: O órgão publica o resultado na mesma plataforma.  
-- **Recursos**: Caso haja impugnação ou recurso, o prazo costuma ser de **2 dias úteis**. Use o módulo **“Recursos”** do portal para apresentar sua contestação, anexando documentos comprobatórios.
+- **Recursos**: Caso haja impugnação ou recurso, o prazo costuma ser de **3 dias úteis**. Use o módulo **“Recursos”** do portal para apresentar sua contestação, anexando documentos comprobatórios.
 
 ## 7. Boas práticas e dicas
 
