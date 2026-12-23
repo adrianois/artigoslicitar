@@ -73,7 +73,7 @@ O pregão eletrônico é a modalidade de licitação mais utilizada pela Adminis
 - **Certidão Negativa de Débitos Trabalhistas (CNDT)**  
 - **Certidão de Regularidade do FGTS (CRF)**  
 - **Atestado de Capacidade Técnica** (quando exigido)  
-- **Declaração de inexistência de impedimentos** (art. 87 da Lei 14.133/2021)
+- **Declaração de inexistência de impedimentos** (conforme a Lei 14.133/2021)
 
 > **Importante:** Todos os documentos devem estar em **PDF** e assinados digitalmente com o certificado da empresa.
 
