@@ -22,7 +22,7 @@ O pregão eletrônico é a modalidade de licitação mais utilizada pela Adminis
 | **Documentação de habilitação** | Certidões negativas, comprovação de regularidade fiscal, qualificação técnica, etc. |
 | **Conta bancária** | Para recebimento de pagamentos e eventual retenção de garantia. |
 
-> **Dica:** Mantenha todas as certidões atualizadas (validade mínima de 90 dias) para evitar rejeição automática da habilitação.
+> **Dica:** Mantenha todas as certidões atualizadas para evitar rejeição automática da habilitação.
 
 ## 2. Cadastro no portal de compras
 
