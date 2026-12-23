@@ -19,7 +19,7 @@ A lei alcança:
 
 - Obras, serviços e fornecimentos destinados à administração pública direta e indireta, autárquicas e fundações públicas;
 - Contratos administrativos de execução, por meio de sua celebração e execução;
-- Contratações de obras e serviços de que trata o art. 23 da Lei nº 8.666/1993.
+- Contratações de obras e serviços nos moldes estabelecidos pela Lei nº 14.133/2021.
 
 Não se aplica às contratações privadas, ao setor privado ou a atividades excluídas por legislação específica.
 
