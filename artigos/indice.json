@@ -1,52 +1,45 @@
 [
   {
-    "id": "lei-14133-guia-pratico",
-    "title": "Lei 14.133/2023: Guia Prático para Licitações Públicas",
-    "date": "2024-01-15",
+    "id": "como-participar-de-pregao-eletronico",
+    "title": "Como participar de pregão eletrônico",
+    "date": "2026-12-22",
     "author": "Adriano",
-    "tags": ["licitações", "lei 14133", "legislação"],
-    "resumo": "Principais mudanças e pontos de atenção da nova Lei de Licitações para gestores públicos e fornecedores.",
-    "arquivo": "lei-14133-guia-pratico.md",
-    "categoria": "Legislação"
-  },
-  {
-    "id": "pregao-eletronico-passo-a-passo",
-    "title": "Pregão Eletrônico: Passo a Passo para Participar",
-    "date": "2024-02-10",
-    "author": "Adriano",
-    "tags": ["pregao", "eletronico", "licitacao"],
-    "resumo": "Como se cadastrar, enviar lances e vencer um pregão eletrônico no portal de compras públicas.",
-    "arquivo": "pregao-eletronico-passo-a-passo.md",
+    "tags": [
+      "pregão eletrônico",
+      "licitações",
+      "tutorial"
+    ],
+    "resumo": "Cadastro, análise do edital, proposta e sessão de lances: o passo a passo para fornecedores.",
+    "arquivo": "como-participar-de-pregao-eletronico.md",
     "categoria": "Tutoriais"
   },
   {
-    "id": "dispensa-de-licitacao-limites",
-    "title": "Dispensa de Licitação: Limites e Requisitos",
-    "date": "2024-03-05",
+    "id": "fases-da-licitacao-etapas",
+    "title": "As Fases da Licitação: Entendendo as Etapas Interna e Externa",
+    "date": "2026-03-30",
     "author": "Adriano",
-    "tags": ["dispensa", "licitacao", "lei 14133"],
-    "resumo": "Quando é possível dispensar a licitação, valores limites e documentação necessária para a contratação direta.",
-    "arquivo": "dispensa-de-licitacao-limites.md",
+    "tags": [
+      "licitações",
+      "lei 14133",
+      "fases da licitação",
+      "etapas"
+    ],
+    "resumo": "O que acontece na fase interna e na fase externa de uma licitação pela Lei 14.133/2021.",
+    "arquivo": "fases-da-licitacao-etapas.md",
     "categoria": "Legislação"
   },
   {
-    "id": "registro-de-precos-vantagens",
-    "title": "Registro de Preços: Vantagens e Cuidados",
-    "date": "2024-03-20",
+    "id": "nova-lei-de-licitacoes-visao-geral",
+    "title": "Nova Lei de Licitações e Contratos Administrativos (Lei 14.133/2021)",
+    "date": "2025-01-01",
     "author": "Adriano",
-    "tags": ["registro de precos", "licitacao", "contratacao"],
-    "resumo": "Entenda como funciona o registro de preços, sua validade e os cuidados para evitar irregularidades.",
-    "arquivo": "registro-de-precos-vantagens.md",
-    "categoria": "Tutoriais"
-  },
-  {
-    "id": "licitacao-sustentavel-criterios",
-    "title": "Licitação Sustentável: Critérios Ambientais em Editais",
-    "date": "2024-04-02",
-    "author": "Adriano",
-    "tags": ["sustentabilidade", "edital", "licitacao"],
-    "resumo": "Como incluir critérios ambientais e sociais em editais de licitação pública de acordo com a legislação vigente.",
-    "arquivo": "licitacao-sustentavel-criterios.md",
-    "categoria": "Especiais"
+    "tags": [
+      "licitações",
+      "contratos administrativos",
+      "lei 14.133/2021"
+    ],
+    "resumo": "Visão geral da Lei 14.133/2021: objeto, princípios e processo de licitação.",
+    "arquivo": "nova-lei-de-licitacoes-visao-geral.md",
+    "categoria": "Legislação"
   }
 ]
