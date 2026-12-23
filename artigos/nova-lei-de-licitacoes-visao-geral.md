@@ -9,7 +9,7 @@ tags: ["licitações", "contratos administrativos", "lei 14.133/2021"]
 
 ## Visão Geral
 
-A Lei nº 14.133, de 24 de dezembro de 2021, também conhecida como Nova Lei de Licitações e Contratos Administrativos, altera a Lei nº 8.666/1993 e consolida as regras que regulamentam as contratações da administração pública. Seu objetivo é estabelecer os princípios, as etapas e os procedimentos aplicáveis a obras, serviços e fornecimentos destinados à administração pública direta e indireta, autárquicas e fundações públicas.
+A Lei nº 14.133, de 1º de abril de 2021, também conhecida como Nova Lei de Licitações e Contratos Administrativos, altera a Lei nº 8.666/1993 e consolida as regras que regulamentam as contratações da administração pública. Seu objetivo é estabelecer os princípios, as etapas e os procedimentos aplicáveis a obras, serviços e fornecimentos destinados à administração pública direta e indireta, autárquicas e fundações públicas.
 
 A nova lei moderniza o regime de licitações, traz maior transparência, organiza as fases do processo e define regras claras para a contratação de obras, serviços e fornecimentos, bem como para contratos administrativos de sua execução.
 
