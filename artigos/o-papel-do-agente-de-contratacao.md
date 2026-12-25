@@ -15,7 +15,7 @@ Este artigo detalha as atribuições, os requisitos, as responsabilidades e o pe
 
 ## 1. O que é o Agente de Contratação?
 
-Conforme o inciso LX do art. 6º da Lei nº 14.133/2021, o **agente de contratação** é a pessoa designada pela autoridade competente entre os servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública para **tomar decisões, acompanhar o curso do processo licitatório, dar impulso à licitação e executar demais atividades necessárias** ao seu bom andamento até a homologação.
+O **agente de contratação** é a pessoa designada pela autoridade competente entre os servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública para **tomar decisões, acompanhar o curso do processo licitatório, dar impulso à licitação e executar demais atividades necessárias** ao seu bom andamento até a homologação.
 
 Em licitações na modalidade pregão, o agente responsável pela condução do certame será designado pregoeiro, atuando o agente de contratação de forma abrangente em diversas modalidades licitatórias.
 
@@ -35,7 +35,7 @@ Para assegurar a impessoalidade, a competência técnica e a probidade administr
 
 O agente de contratação possui um rol robusto de competências durante a fase externa da licitação. Entre as principais atividades, destacam-se:
 
-1. **Condução da Sessão Pública:** Receber propostas e Lances, analisar a aceitabilidade dos preços e classificar as propostas.
+1. **Condução da Sessão Pública:** Receber propostas e lances, analisar a aceitabilidade dos preços e classificar as propostas.
 2. **Fase de Habilitação:** Verificar a documentação de regularidade fiscal, trabalhista, jurídica e qualificação econômico-financeira e técnica da empresa licitante vencedora.
 3. **Negociação de Condições:** Negociar diretamente com o fornecedor para obtenção de condições mais vantajosas para a Administração.
 4. **Saneamento de Erros:** Permitir a correção de falhas formais que não comprometam a substância dos documentos ou propostas.
