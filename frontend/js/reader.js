@@ -15,13 +15,13 @@ async function buscar(url) {
 async function iniciar() {
   const id = new URLSearchParams(location.search).get("artigo");
   try {
-    const indice = await (await buscar("../artigos/indice.json")).json();
+    const indice = await (await buscar("artigos/indice.json")).json();
     const artigo = indice.find((a) => a.id === id);
     if (!artigo) {
       falhar("Artigo não encontrado", "Volte para a listagem e escolha um artigo.");
       return;
     }
-    const markdown = (await (await buscar(`../artigos/${artigo.arquivo}`)).text())
+    const markdown = (await (await buscar(`artigos/${artigo.arquivo}`)).text())
       .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "") // metadados
       .replace(/^\s*# .*\r?\n/, ""); // o título já aparece no cabeçalho
 
