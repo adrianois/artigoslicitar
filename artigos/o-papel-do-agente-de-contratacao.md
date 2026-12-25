@@ -17,7 +17,7 @@ Este artigo detalha as atribuições, os requisitos, as responsabilidades e o pe
 
 Conforme o inciso LX do art. 6º da Lei nº 14.133/2021, o **agente de contratação** é a pessoa designada pela autoridade competente entre os servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública para **tomar decisões, acompanhar o curso do processo licitatório, dar impulso à licitação e executar demais atividades necessárias** ao seu bom andamento até a homologação.
 
-Diferente do antigo pregoeiro (regido pela Lei nº 10.520/2002), o agente de contratação atua de forma abrangente em diversas modalidades licitatórias, com destaque para o pregão e a concorrência.
+Em licitações na modalidade pregão, o agente responsável pela condução do certame será designado pregoeiro, atuando o agente de contratação de forma abrangente em diversas modalidades licitatórias.
 
 ---
 
@@ -46,7 +46,7 @@ O agente de contratação possui um rol robusto de competências durante a fase 
 ## 4. Atuação Individual ou Colegiada (Comissão de Contratação)
 
 * **Regra Geral:** O agente de contratação atua de forma **individual** na condução do certame.
-* **Exceção (Conprego/Concorrência Complexa):** Nas licitações que envolvam bens ou serviços **especiais** de alta complexidade técnica, o art. 8º da Lei 14.133/2021 determina que a condução será feita por uma **Comissão de Contratação** (formada por pelo menos três membros).
+* **Exceção (Conprego/Concorrência Complexa):** Nas licitações que envolvam bens ou serviços especiais, o art. 8º da Lei 14.133/2021 permite que a condução seja feita por uma Comissão de Contratação (formada por pelo menos três membros).
 
 ---
 
