@@ -15,7 +15,7 @@ async function buscar(url) {
 async function iniciar() {
   const id = new URLSearchParams(location.search).get("artigo");
   try {
-    const indice = await (await buscar("../artigos/indice.json")).json();
+    const indice = await (await buscar("/artigos/indice.json")).json();
     const artigo = indice.find((a) => a.id === id);
     if (!artigo) {
       falhar("Artigo não encontrado", "Volte para a listagem e escolha um artigo.");
