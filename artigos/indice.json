@@ -41,5 +41,20 @@
     "resumo": "Visão geral da Lei 14.133/2021: objeto, princípios e processo de licitação.",
     "arquivo": "nova-lei-de-licitacoes-visao-geral.md",
     "categoria": "Legislação"
+  },
+  {
+    "id": "o-fiscal-de-contrato",
+    "title": "O Fiscal de Contrato na Lei 14.133/2021",
+    "date": "2026-12-25",
+    "author": "Adriano",
+    "tags": [
+      "fiscal de contrato",
+      "lei 14.133",
+      "contratos administrativos",
+      "licitações"
+    ],
+    "resumo": "Papel, atribuições, registro de ocorrências e responsabilidades do fiscal de contrato conforme a Lei 14.133/2021.",
+    "arquivo": "o-fiscal-de-contrato.md",
+    "categoria": "Legislação"
   }
 ]
