@@ -26,7 +26,7 @@ Em licitações na modalidade pregão, o agente responsável pela condução do 
 Para assegurar a impessoalidade, a competência técnica e a probidade administrativa, a lei estabelece critérios rigorosos para a escolha do agente de contratação:
 
 * **Vínculo Permanente:** Deve ser preferencialmente servidor efetivo ou empregado público do quadro permanente da Administração Pública.
-* **Qualificação Técnica:** A pessoa designada deve possuir atribuições relacionadas a licitações e contratos ou ter formação compatível, além de receber capacitação contínua fornecida pelo órgão.
+* **Qualificação Técnica:** A pessoa designada deve preferencialmente possuir atribuições relacionadas a licitações e contratos ou ter formação compatível ou qualificação atestada por certificação profissional, contando com capacitação contínua.
 * **Incompatibilidades (Segregação de Funções):** O agente de contratação **não** pode ser designado se houver conflito de interesses, devendo-se observar a segregação de funções para evitar que o mesmo servidor elabore o projeto básico/ETP, atue na comissão de contratação e julgue recursos sem a devida independência.
 
 ---

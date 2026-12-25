@@ -49,7 +49,7 @@ O pregão eletrônico é a modalidade de licitação mais utilizada pela Adminis
 ## 3. Consulta de editais
 
 1. No menu principal, escolha **“Licitações”** → **“Pregão Eletrônico”**.  
-2. Utilize filtros (orgão, data, objeto) para encontrar oportunidades relevantes.  
+2. Utilize filtros (órgão, data, objeto) para encontrar oportunidades relevantes.  
 3. Clique no número do edital para abrir a **“Ata de Registro de Preços”** ou **“Termo de Referência”**.  
 
 ### 3.1 Análise do edital

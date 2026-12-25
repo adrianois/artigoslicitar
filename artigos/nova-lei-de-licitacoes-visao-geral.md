@@ -32,7 +32,7 @@ A Lei 14.133/2021 mantém e reforça princípios como:
 - Moralidade;
 - Publicidade;
 - Eficiência;
-- Vedação à discriminação.
+- Economicidade.
 
 Esses princípios orientam toda a fase da contratação, desde a planejamento até a execução e a prestação de contas.
 
