@@ -56,5 +56,20 @@
     "resumo": "Papel, atribuições, registro de ocorrências e responsabilidades do fiscal de contrato conforme a Lei 14.133/2021.",
     "arquivo": "o-fiscal-de-contrato.md",
     "categoria": "Legislação"
+  },
+  {
+    "id": "valores-de-limite-de-dispensa-de-licitacoes",
+    "title": "Valores de limite de dispensa de licitações",
+    "date": "2026-12-26",
+    "author": "Adriano",
+    "tags": [
+      "dispensa de licitação",
+      "lei 14.133",
+      "valores",
+      "limites"
+    ],
+    "resumo": "Artigo detalhando os valores atualizados e as regras para dispensa de licitação conforme a Lei 14.133/2021 e atualizações.",
+    "arquivo": "valores-de-limite-de-dispensa-de-licitacoes.md",
+    "categoria": "Legislação"
   }
 ]
