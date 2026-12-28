@@ -1,4 +1,4 @@
-# Artigos Licitar
+# Licitar.MS
 
 Centralize artigos, tutoriais e documentações sobre licitações públicas em um único repositório e ofereça uma interface web estática e responsiva para leitura fácil.
 
@@ -15,7 +15,7 @@ Centralize artigos, tutoriais e documentações sobre licitações públicas em 
 
 ## Sobre o Projeto
 
-O **Artigos Licitar** tem como objetivo reunir, organizar e disponibilizar publicamente conteúdos em Markdown sobre processos de licitação, legislação (ex.: Lei 14.133/2021) e boas práticas. Cada artigo contém metadados no front‑matter, facilitando a indexação e a busca.
+O **Licitar.MS** tem como objetivo reunir, organizar e disponibilizar publicamente conteúdos em Markdown sobre processos de licitação, legislação (ex.: Lei 14.133/2021) e boas práticas. Cada artigo contém metadados no front‑matter, facilitando a indexação e a busca.
 
 A interface web, desenvolvida em HTML/CSS/JavaScript puro (com Tailwind CSS via CDN), carrega dinamicamente os arquivos Markdown usando **marked.js** e realça a sintaxe com **highlight.js**.
 

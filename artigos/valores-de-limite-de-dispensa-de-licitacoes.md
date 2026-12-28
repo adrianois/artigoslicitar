@@ -20,7 +20,7 @@ Conforme o **art. 75 da Lei nº 14.133/2021**, é dispensável a licitação. Os
 
 - **Art. 75, inciso I:** R$ 130.984,20 para contratação de obras e serviços de engenharia ou de manutenção de veículos automotores;
 - **Art. 75, inciso II:** R$ 65.492,11 para contratação de outros serviços e compras;
-- **Art. 75, inciso IV, alínea c:** R$ 392.952,63 para produtos para pesquisa e desenvolvimento, limitada a contratação, no caso de obras e serviços de engenharia;
+- **Art. 75, inciso IV, alínea c:** R$ 392.952,63 para obras e serviços de engenharia ligados a pesquisa e desenvolvimento;
 - **Art. 75, § 7º:** R$ 10.478,74 para contratações de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças.
 
 ---

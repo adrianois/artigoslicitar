@@ -46,7 +46,7 @@ O agente de contratação possui um rol robusto de competências durante a fase 
 ## 4. Atuação Individual ou Colegiada (Comissão de Contratação)
 
 * **Regra Geral:** O agente de contratação atua de forma **individual** na condução do certame.
-* **Exceção (Concurso/Concorrência Complexa):** Nas licitações que envolvam bens ou serviços especiais, o art. 8º da Lei 14.133/2021 permite que a condução seja feita por uma Comissão de Contratação (formada por pelo menos três membros).
+* **Exceção (bens ou serviços especiais):** Nas licitações que envolvam bens ou serviços especiais, o art. 8º da Lei 14.133/2021 permite que a condução seja feita por uma Comissão de Contratação (formada por pelo menos três membros).
 
 ---
 
