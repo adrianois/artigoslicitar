@@ -35,7 +35,7 @@ async function iniciar() {
       span.textContent = tag;
       return span;
     }));
-    conteudo.innerHTML = marked.parse(markdown);
+    conteudo.innerHTML = DOMPurify.sanitize(marked.parse(markdown));
     conteudo.querySelectorAll("pre code").forEach((bloco) => hljs.highlightElement(bloco));
   } catch (erro) {
     console.error("Erro ao carregar o artigo:", erro);

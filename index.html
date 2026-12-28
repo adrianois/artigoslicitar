@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Licitar.MS - Central de Conteúdos sobre Licitações Públicas</title>
     <meta name="description" content="Central de artigos sobre licitações públicas, com tutoriais, análises e jurisprudência da Lei 14.133/2021.">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.0"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -72,7 +72,7 @@
             </div>
 
             <!-- Estado Vazio (Busca sem resultados) -->
-            <div id="empty-state" class="hidden text-center py-16 bg-slate-900/50 rounded-2xl border border-slate-800">
+            <div id="empty-state" role="status" aria-live="polite" class="hidden text-center py-16 bg-slate-900/50 rounded-2xl border border-slate-800">
                 <div class="text-amber-500/60 text-5xl mb-4">
                     <i class="fas fa-search-minus"></i>
                 </div>
@@ -97,6 +97,6 @@
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
 </body>
 </html>
