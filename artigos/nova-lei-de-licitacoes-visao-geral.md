@@ -34,7 +34,7 @@ A Lei 14.133/2021 mantém e reforça princípios como:
 - Eficiência;
 - Economicidade.
 
-Esses princípios orientam toda a fase da contratação, desde a planejamento até a execução e a prestação de contas.
+Esses princípios orientam toda a fase da contratação, desde o planejamento até a execução e a prestação de contas.
 
 ## Contratações de Obras, Serviços e Fornecimentos
 

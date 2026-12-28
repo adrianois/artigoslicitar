@@ -16,7 +16,12 @@ Este artigo detalha regras e dispositivos aplicáveis conforme a legislação e 
 
 ## 1. Regras Gerais e Aferição de Valores
 
-Conforme o **art. 75 da Lei nº 14.133/2021**, é dispensável a licitação. Para fins de aferição dos valores que atendam aos limites referidos nos incisos I e II do caput do referido artigo, deverão ser observadas as diretrizes normativas pertinentes.
+Conforme o **art. 75 da Lei nº 14.133/2021**, é dispensável a licitação. Os valores em vigor, atualizados pelo Decreto nº 12.807/2025, são os seguintes:
+
+- **Art. 75, inciso I:** R$ 130.984,20 para contratação de obras e serviços de engenharia ou de manutenção de veículos automotores;
+- **Art. 75, inciso II:** R$ 65.492,11 para contratação de outros serviços e compras;
+- **Art. 75, inciso IV, alínea c:** R$ 392.952,63 para produtos para pesquisa e desenvolvimento, limitada a contratação, no caso de obras e serviços de engenharia;
+- **Art. 75, § 7º:** R$ 10.478,74 para contratações de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças.
 
 ---
 

@@ -55,7 +55,8 @@ O pregão eletrônico é a modalidade de licitação mais utilizada pela Adminis
 ### 3.1 Análise do edital
 
 - **Objeto**: Verifique se o bem/serviço está dentro do escopo da sua empresa.  
-- **Critério de julgamento** | Menor preço ou maior desconto.  
+| Critério de julgamento | Menor preço ou maior desconto |
+|------------------------|--------------------------------|  
 - **Prazo de entrega**: Compatível com sua capacidade operacional.  
 - **Documentação exigida**: Lista de documentos que deverão ser enviados junto à proposta.
 

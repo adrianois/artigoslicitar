@@ -1,4 +1,4 @@
-const INDICE_URL = "artigos/indice.json";
+const INDICE_URL = "../artigos/indice.json";
 
 const grid = document.getElementById("articles-grid");
 const vazio = document.getElementById("empty-state");
