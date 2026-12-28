@@ -9,46 +9,50 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gradient-to-br from-slate-50 via-blue-50/30 to-slate-100 text-slate-900 antialiased">
-  <nav role="navigation" class="bg-white border-b border-gray-200 sticky top-0 z-50">
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-amber-500 selection:text-slate-950">
+  <nav role="navigation" class="bg-slate-900/80 backdrop-blur-md border-b border-slate-800/80 sticky top-0 z-50 shadow-xl">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between h-16 items-center">
+      <div class="flex justify-between h-20 items-center">
         <div class="flex items-center gap-2">
-          <a href="index.html" class="flex items-center space-x-2 text-2xl font-bold text-blue-900">
-            <i class="fas fa-gavel text-amber-500"></i>
-            <span>Licitar.MS</span>
+          <a href="index.html" class="flex items-center space-x-3 text-2xl font-extrabold tracking-tight group">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-300 flex items-center justify-center text-slate-950 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition">
+              <i class="fas fa-gavel"></i>
+            </div>
+            <span class="bg-gradient-to-r from-white via-slate-100 to-amber-300 bg-clip-text text-transparent">Licitar.MS</span>
           </a>
         </div>
         <div class="flex items-center gap-4">
-          <a href="index.html" class="text-gray-600 hover:text-blue-600">Início</a>
-          <form action="index.html" class="relative">
-            <input type="text" id="buscaRapida" name="q" aria-label="Buscar artigos" placeholder="Buscar artigos..." class="pl-10 pr-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none text-sm w-64">
-            <svg aria-hidden="true" class="w-5 h-5 text-gray-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          <a href="index.html" class="text-slate-300 hover:text-amber-400 font-medium transition text-sm">Início</a>
+          <form action="index.html" class="relative hidden sm:block">
+            <input type="text" id="buscaRapida" name="q" aria-label="Buscar artigos" placeholder="Buscar artigos..." class="pl-10 pr-4 py-2 bg-slate-950 border border-slate-800 text-white placeholder-slate-500 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none text-sm w-64 shadow-inner">
+            <svg aria-hidden="true" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
           </form>
         </div>
       </div>
     </div>
   </nav>
 
-  <main class="max-w-4xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
-    <article class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-      <header class="p-6 sm:p-8 border-b border-gray-100">
-        <div class="flex flex-wrap gap-2 mb-4" id="tagsContainer"></div>
-        <h1 id="tituloArtigo" class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Carregando artigo...</h1>
-        <div class="flex items-center gap-4 text-sm text-gray-500">
-          <time id="dataArtigo" datetime="2023-09-01"></time>
-          <span id="autorArtigo"></span>
+  <main class="max-w-4xl mx-auto py-12 px-4 sm:px-6 lg:px-8 animate-fade-in">
+    <article class="bg-slate-900 border border-slate-800 rounded-3xl shadow-2xl overflow-hidden">
+      <header class="p-8 sm:p-12 border-b border-slate-800 bg-gradient-to-b from-slate-900 to-slate-900/50">
+        <div class="flex flex-wrap gap-2 mb-6" id="tagsContainer"></div>
+        <h1 id="tituloArtigo" class="text-3xl sm:text-5xl font-extrabold text-white mb-4 tracking-tight leading-tight">Carregando artigo...</h1>
+        <div class="flex items-center gap-6 text-sm text-slate-400">
+          <div class="flex items-center gap-2"><i class="far fa-calendar-alt text-amber-400"></i><time id="dataArtigo" datetime="2023-09-01"></time></div>
+          <div class="flex items-center gap-2"><i class="far fa-user text-amber-400"></i><span id="autorArtigo"></span></div>
         </div>
       </header>
-      <div class="p-6 sm:p-8 prose prose-lg max-w-none" id="conteudoArtigo">
-        <div class="flex flex-col items-center justify-center h-64 text-gray-400">
-          <svg class="w-12 h-12 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-          <p>Carregando conteúdo do artigo...</p>
+      <div class="p-8 sm:p-12 prose prose-invert prose-lg max-w-none text-slate-300" id="conteudoArtigo">
+        <div class="flex flex-col items-center justify-center h-64 text-slate-500">
+          <svg class="w-12 h-12 mb-2 text-amber-500/50 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <p class="text-slate-400">Carregando conteúdo do artigo...</p>
         </div>
       </div>
-      <footer class="p-6 sm:p-8 bg-gray-50 border-t border-gray-100 flex justify-between items-center">
-        <a href="index.html" class="text-blue-600 hover:text-blue-800 font-medium">← Voltar para a listagem</a>
-        <a href="https://instagram.com/licitar.ms" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-amber-500 transition">
+      <footer class="p-8 sm:p-10 bg-slate-950 border-t border-slate-800 flex justify-between items-center">
+        <a href="index.html" class="text-amber-400 hover:text-amber-300 font-semibold flex items-center gap-2 transition">
+          <i class="fas fa-arrow-left text-sm"></i> Voltar para a listagem
+        </a>
+        <a href="https://instagram.com/licitar.ms" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-amber-400 transition flex items-center gap-2">
           <i class="fab fa-instagram text-lg"></i> @licitar.ms
         </a>
       </footer>

@@ -25,13 +25,13 @@ async function iniciar() {
       .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "") // metadados
       .replace(/^\s*# .*\r?\n/, ""); // o título já aparece no cabeçalho
 
-    document.title = `${artigo.title} | Artigos Licitar`;
+    document.title = `${artigo.title} | Licitar.MS`;
     titulo.textContent = artigo.title;
     document.getElementById("dataArtigo").textContent = artigo.date.split("-").reverse().join("/");
     document.getElementById("autorArtigo").textContent = artigo.author;
     document.getElementById("tagsContainer").replaceChildren(...artigo.tags.map((tag) => {
       const span = document.createElement("span");
-      span.className = "bg-blue-50 text-blue-700 text-xs px-2 py-1 rounded";
+      span.className = "bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-medium px-3 py-1 rounded-full";
       span.textContent = tag;
       return span;
     }));

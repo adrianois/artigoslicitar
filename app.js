@@ -20,14 +20,18 @@ function normalizar(texto) {
 
 function cartao(artigo) {
   const tags = artigo.tags
-    .map((tag) => `<span class="bg-slate-100 text-slate-600 text-xs px-2 py-1 rounded">${escapar(tag)}</span>`)
+    .map((tag) => `<span class="bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-medium px-2.5 py-1 rounded-full">${escapar(tag)}</span>`)
     .join("");
   return `
     <a href="artigo.html?artigo=${encodeURIComponent(artigo.id)}"
-       class="flex flex-col bg-white p-6 border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transition">
-      <h3 class="text-lg font-semibold text-slate-900 mb-2">${escapar(artigo.title)}</h3>
-      <p class="text-slate-600 text-sm flex-grow mb-4">${escapar(artigo.resumo)}</p>
-      <time class="text-xs text-slate-500 mb-3">${escapar(artigo.date.split("-").reverse().join("/"))}</time>
+       class="flex flex-col bg-slate-900 border border-slate-800 p-6 rounded-2xl card-hover relative overflow-hidden group">
+      <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-amber-500 to-amber-300 opacity-0 group-hover:opacity-100 transition"></div>
+      <div class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+        <i class="far fa-calendar-alt text-amber-400"></i>
+        <time>${escapar(artigo.date.split("-").reverse().join("/"))}</time>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-3 group-hover:text-amber-400 transition">${escapar(artigo.title)}</h3>
+      <p class="text-slate-300 text-sm flex-grow mb-6 leading-relaxed">${escapar(artigo.resumo)}</p>
       <div class="flex flex-wrap gap-2">${tags}</div>
     </a>`;
 }
